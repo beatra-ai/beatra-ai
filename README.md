@@ -8,7 +8,7 @@ Beatra は AI Agent のためのクリエイティブ実行基盤です。Agent 
 
 ## Start here
 
-This account holds Beatra's official repositories: the catalog [beatra-ai/beatra-skills](https://github.com/beatra-ai/beatra-skills) with every Beatra skill, 23 single-skill repositories under [Skills](#skills), and 2 [prompt libraries](#prompt-libraries) of real prompts and results for one model each.
+This account holds Beatra's official repositories: the catalog [beatra-ai/beatra-skills](https://github.com/beatra-ai/beatra-skills) with every Beatra skill, 24 single-skill repositories under [Skills](#skills), and 2 [prompt libraries](#prompt-libraries) of real prompts and results for one model each.
 
 | You want | Start with |
 | --- | --- |
@@ -48,13 +48,14 @@ Then ask your agent: *"Turn this product photo into a 5-second clip with a slow 
 | [ai-image-realism-skill](https://github.com/beatra-ai/ai-image-realism-skill) | Make existing AI portraits, product images, and marketing visuals look more natural by fixing plastic skin, malformed hands and faces, repeated textures, and inconsistent lighting. |
 | [ai-storyboard-generator-skill](https://github.com/beatra-ai/ai-storyboard-generator-skill) | Turn a script, scene, or ad brief into a practical shot list and one to four storyboard key-frame images. |
 
-### Video (3)
+### Video (4)
 
 | Skill | What it does |
 | --- | --- |
 | [talking-avatar-video-skill](https://github.com/beatra-ai/talking-avatar-video-skill) | Turn one portrait and a short script into a talking avatar video. |
 | [ai-video-generator-skill](https://github.com/beatra-ai/ai-video-generator-skill) | Generate, animate, edit, and extend short AI videos for ads, product stories, social posts, b-roll, transitions, and cinematic concepts. |
 | [viral-video-remake-skill](https://github.com/beatra-ai/viral-video-remake-skill) | Break a short video that worked into its hook, beats, and call to action, then rebuild that structure around your own subject as a shot list, beat frames, and narration, delivered as one vertical clip or as segmented sources with captions and a timecoded edit list. |
+| [happywan-ai-video-skill](https://github.com/beatra-ai/happywan-ai-video-skill) | Make videos with HappyWan, Alibaba's AI video model: start from text, a photo, first and last frames, or references and get 2 to 45 seconds with sound, up to 1080p. |
 
 ### Music & Voice (7)
 
@@ -91,17 +92,17 @@ claude mcp add --transport http beatra https://mcp.beatra.ai/mcp
 ## Models
 
 <details>
-<summary>Models (30) — image, video, music, voice, understanding</summary>
+<summary>Models (36) — image, video, music, voice, understanding</summary>
 
 **Image** — Qwen Image 3.0, MiniMax H3 Image, Qwen Image 2.0 Fast, Qwen Image 3.0 Pro, GPT Image 2.5 Flare, GPT Image 2.5 Sunburst, GPT Image 2, Wan Image 2.7 Fast, Qwen Image 2.0 Pro, Wan Image 2.7 Pro
 
-**Video** — Wan 3.0 Video, Seedance 2.0 Mini, Wan 2.7, MiniMax H3, HappyHorse 1.1, Seedance 2.0 Fast, Seedance 2.0, Wan 3.0 Video Prime, Seedance 2.5, Wan 2.7 Video Edit, HappyHorse 1.0 Video Edit
+**Video** — Wan 3.0 Video, Seedance 2.0 Mini, Wan 2.7, MiniMax H3, HappyHorse 1.1, Seedance 2.0 Fast, Seedance 2.0, Wan 3.0 Video Prime, Seedance 2.5, HappyWan, HappyWan Prime, Wan 2.7 Video Edit, HappyHorse 1.0 Video Edit
 
 **Music** — Suno 6, MiniMax Music 3.0
 
-**Voice** — MiniMax Speech 2.8 HD, MiniMax Speech 2.8 Turbo, Doubao Seed TTS 2.0, ElevenLabs v4 Turbo, ElevenLabs v4, MiniMax Voice Clone
+**Voice** — MiniMax Speech 2.8 HD, MiniMax Speech 2.8 Turbo, Doubao Seed TTS 3.0, Doubao Seed TTS 2.0, ElevenLabs v4 Turbo, ElevenLabs v4, MiniMax Voice Clone, ElevenLabs Voice Clone
 
-**Understanding** — MiniMax M3
+**Understanding** — GLM-5.3-Flash, MiniMax M3.1 Flash, MiniMax M3
 </details>
 
 ## Links
