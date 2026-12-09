@@ -8,7 +8,7 @@ Beatra は AI Agent のためのクリエイティブ実行基盤です。Agent 
 
 ## Start here
 
-This account holds Beatra's official repositories: the catalog [beatra-ai/beatra-skills](https://github.com/beatra-ai/beatra-skills) with every Beatra skill, 24 single-skill repositories under [Skills](#skills), and 2 [prompt libraries](#prompt-libraries) of real prompts and results for one model each.
+This account holds Beatra's official repositories: the catalog [beatra-ai/beatra-skills](https://github.com/beatra-ai/beatra-skills) with every Beatra skill, 25 single-skill repositories under [Skills](#skills), and 2 [prompt libraries](#prompt-libraries) of real prompts and results for one model each.
 
 | You want | Start with |
 | --- | --- |
@@ -35,7 +35,7 @@ Then ask your agent: *"Turn this product photo into a 5-second clip with a slow 
 
 ## Skills
 
-### Images (8)
+### Images (9)
 
 | Skill | What it does |
 | --- | --- |
@@ -47,6 +47,7 @@ Then ask your agent: *"Turn this product photo into a 5-second clip with a slow 
 | [ai-headshot-generator-skill](https://github.com/beatra-ai/ai-headshot-generator-skill) | Turn a casual selfie into a professional headshot with a new background, business attire, and studio lighting for resumes, company websites, career profiles, and social media. |
 | [ai-image-realism-skill](https://github.com/beatra-ai/ai-image-realism-skill) | Make existing AI portraits, product images, and marketing visuals look more natural by fixing plastic skin, malformed hands and faces, repeated textures, and inconsistent lighting. |
 | [ai-storyboard-generator-skill](https://github.com/beatra-ai/ai-storyboard-generator-skill) | Turn a script, scene, or ad brief into a practical shot list and one to four storyboard key-frame images. |
+| [nano-banana-3-skill](https://github.com/beatra-ai/nano-banana-3-skill) | Make images with Nano Banana 3, Google's Gemini image model: start from a text prompt, or edit and combine up to four of your photos, and get PNGs from 1K to 8K, with a transparent background when you need one. |
 
 ### Video (4)
 
@@ -92,9 +93,9 @@ claude mcp add --transport http beatra https://mcp.beatra.ai/mcp
 ## Models
 
 <details>
-<summary>Models (36) — image, video, music, voice, understanding</summary>
+<summary>Models (37) — image, video, music, voice, understanding</summary>
 
-**Image** — Qwen Image 3.0, MiniMax H3 Image, Qwen Image 2.0 Fast, Qwen Image 3.0 Pro, GPT Image 2.5 Flare, GPT Image 2.5 Sunburst, GPT Image 2, Wan Image 2.7 Fast, Qwen Image 2.0 Pro, Wan Image 2.7 Pro
+**Image** — Qwen Image 3.0, MiniMax H3 Image, Qwen Image 2.0 Fast, Qwen Image 3.0 Pro, GPT Image 2.5 Flare, GPT Image 2.5 Sunburst, GPT Image 2, Wan Image 2.7 Fast, Qwen Image 2.0 Pro, Wan Image 2.7 Pro, Gemini Nano Banana 3
 
 **Video** — Wan 3.0 Video, Seedance 2.0 Mini, Wan 2.7, MiniMax H3, HappyHorse 1.1, Seedance 2.0 Fast, Seedance 2.0, Wan 3.0 Video Prime, Seedance 2.5, HappyWan, HappyWan Prime, Wan 2.7 Video Edit, HappyHorse 1.0 Video Edit
 
